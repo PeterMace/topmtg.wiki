@@ -103,11 +103,11 @@ hurt to run it again.
       heroku container:release web -a {NAME_OF_HEROKU_APP}
       ```
 
-10. set up your database
+10. set up your database (Seed must be run in detached for all 29000+ scryfall records to populate)
 
       ```bash
       heroku run -a {NAME_OF_HEROKU_APP} flask db upgrade
-      heroku run -a {NAME_OF_HEROKU_APP} flask seed all
+      heroku run:detached -a {NAME_OF_HEROKU_APP} flask seed all
       ```
 
 11. Under Settings find "Config Vars" and add any additional/secret .env
