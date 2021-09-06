@@ -1,1 +1,1 @@
-`![](https://github.com/PeterMace/topmtg/blob/main/Reference%20Docs/Database.png)`
+[](https://github.com/PeterMace/topmtg/blob/main/Reference%20Docs/Database.png)`
