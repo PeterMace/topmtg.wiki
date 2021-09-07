@@ -3,7 +3,7 @@
 This website is designed to help create, share, and edit Commander(Elder Dragon Highlander) decks. A user will be able to create a deck and description. Add and remove cards from a search input of 29000 cards+. 
 
 ### Stakeholders
-Our users are going to MTG players, particularly those who play the game format Elder Dragon Highlander also known as Commander. This site doesn't cater to professional play but does have features useful for beginners and competitive EDH players.
+Our users are going to MTG players, particularly those who play the game format Elder Dragon Highlander also known as Commander. This site doesn't cater to professional players but does have features useful for beginners and competitive EDH players.
 
 
 ***Replace default README File***
